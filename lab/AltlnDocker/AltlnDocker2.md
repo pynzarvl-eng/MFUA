@@ -22,7 +22,7 @@ apt-get update && apt-get install fastfetch
 fastfetch
 ```
 
-![]()
+![](место од скрин)
 
 Выйти из контейнера с Alt
 

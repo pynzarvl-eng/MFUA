@@ -22,7 +22,7 @@ apt-get update && apt-get install fastfetch
 fastfetch
 ```
 
-![](/img/AltlnDocker.png)
+![]()
 
 Выйти из контейнера с Alt
 

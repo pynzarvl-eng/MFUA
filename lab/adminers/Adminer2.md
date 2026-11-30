@@ -11,7 +11,8 @@ docker run -d \
 
 Откройте в браузере: http://localhost:8084
 
-![](/img/Adminer1.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/adminers/docker%20exec%20-it%20my-nginx%20.png
+)
 
 Необязательно: при необходимости можно из этого же образа создать ещё один контейнер:
 

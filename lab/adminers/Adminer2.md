@@ -13,14 +13,3 @@ docker run -d \
 
 ![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/adminers/docker%20exec%20-it%20my-nginx%20.png
 )
-
-Необязательно: при необходимости можно из этого же образа создать ещё один контейнер:
-
-```shell
-docker run -d \
-  --name adminer_2 \
-  -p 8085:8080 \
-  adminer:latest
-```
-
-Откройте в браузере: http://localhost:8085

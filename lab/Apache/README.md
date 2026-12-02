@@ -12,6 +12,6 @@ http://localhost:8081/ до правки:
 
 http://localhost:8081/ после правки:
 
-![отредактированная страница]()
+![отредактированная страница](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Apache/privet.png)
 
 Контейнер остановлен и удалён.

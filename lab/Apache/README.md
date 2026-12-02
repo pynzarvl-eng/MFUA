@@ -4,11 +4,11 @@
 docker run -d --name my-apache -p 8081:80 httpd
 ```
 
-![запуск]()
+![запуск](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Apache/Its_work.png)
 
 http://localhost:8081/ до правки:
 
-![It works]()
+![It works](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Apache/Its_work.png)
 
 Страница `/usr/local/apache2/htdocs/index.html` заменена на свою, с `<meta charset="UTF-8">`.
 

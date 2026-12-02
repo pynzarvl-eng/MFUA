@@ -41,7 +41,7 @@ micro /usr/local/apache2/htdocs/index.html
 
 [Проверьте результат по адрес http://localhost:8081](http://localhost:8081)
 
-![task 2](/Docker/Apache/task%202.png)
+![task 2](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/apache/scrine/4.png)
 
 Выйти из контейнера:
 ```shell

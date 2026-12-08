@@ -1,7 +1,5 @@
 ﻿# Redis
 
-Скриншоты терминала VS Code (WSL Ubuntu).
-
 ### get
 
 ![get](img/get.png)

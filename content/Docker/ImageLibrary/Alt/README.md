@@ -1,7 +1,5 @@
 ﻿# Alt
 
-Скриншоты терминала VS Code (WSL Ubuntu).
-
 ### images
 
 ![images](img/images.png)

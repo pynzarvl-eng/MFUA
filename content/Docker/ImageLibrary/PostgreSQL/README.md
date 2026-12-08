@@ -1,7 +1,5 @@
 ﻿# PostgreSQL
 
-Скриншоты терминала VS Code (WSL Ubuntu).
-
 ### psql
 
 ![psql](img/psql.png)

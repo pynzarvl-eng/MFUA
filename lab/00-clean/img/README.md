@@ -4,7 +4,7 @@
 
 ### ps-after
 
-![ps-after](lab/00-clean/img/ps-after.png)
+![ps-after]([lab/00-clean/img/ps-after.png](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/00-clean/img/ps-after.png))
 
 ### version
 

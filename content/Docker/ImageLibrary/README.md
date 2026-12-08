@@ -1,6 +1,5 @@
 ﻿# Лабораторные работы
 
-- [00-clean](00-clean/README.md)
 - [Adminer](Adminer/README.md)
 - [Alt](Alt/README.md)
 - [Apache](Apache/README.md)

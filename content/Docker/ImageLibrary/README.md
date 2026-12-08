@@ -1,7 +1,4 @@
 ﻿# Лабораторные работы
-
-Команды выполнены в терминале VS Code, Ubuntu (WSL). Каждый скриншот обрезан до панели терминала и показывает вывод своей команды.
-
 - [Adminer](Adminer/README.md)
 - [Alt](Alt/README.md)
 - [Apache](Apache/README.md)
@@ -21,5 +18,3 @@
 - [speedtest](speedtest/README.md)
 - [Ubuntu](Ubuntu/README.md)
 - [WelcomeToDocker](WelcomeToDocker/README.md)
-
-Metasploitable2, Jira и Doom не запускались. Ollama уже есть в [Ollama.md](../../../Ollama.md).

@@ -4,7 +4,7 @@
 
 ### ps-after
 
-![ps-after](img/ps-after.png)
+![ps-after](lab/00-clean/img/ps-after.png)
 
 ### version
 

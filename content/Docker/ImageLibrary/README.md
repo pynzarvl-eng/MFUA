@@ -1,7 +1,4 @@
-﻿# Лабораторные работы: Docker Image Library
-
-Команды выполнены в терминале VS Code, профиль Ubuntu (WSL). Контейнеры после проверки остановлены и удалены.
-
+﻿# Лабораторные работы
 
 - [00-clean](00-clean/README.md)
 - [Adminer](Adminer/README.md)

@@ -8,6 +8,7 @@
 - [Git](/Git.md)
 - [Запуск Олламы в контейнер](https://github.com/pynzarvl-eng/MFUA/blob/main/Ollama.md)
  - [Docker](https://github.com/pynzarvl-eng/MFUA/blob/main/docker.md)
+- [Docker Image Library](content/Docker/ImageLibrary/README.md)
   
 ## Реепозиторий преподователя
 - [репозиторий](https://github.com/rurewa/imfua)

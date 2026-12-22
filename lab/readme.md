@@ -8,4 +8,4 @@
 
 -[nginx](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/Nginx.md)
 
--[my-python-app](
+-[my-python-app](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/my-python-app/README.md)

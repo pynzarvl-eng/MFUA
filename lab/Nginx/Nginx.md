@@ -121,25 +121,25 @@ curl http://localhost/
 docker pull nginx
 ```
 
-![alt text](./img/Nginx%2020.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/8.png)
 
 Получить информацию по загруженному образу:
 ```shell
 docker inspect nginx
 ```
 
-![alt text](./img/Nginx%2021.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/9.png)
 
 При необходимости остановить контейнер с таким именем:
 ```shell
 docker stop my-nginx
 ```
 
-![alt text](./img/Nginx%2022.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11(10).png)
 
 Проверьте остановленное приложение в браузере по тому же адресу, обновив страницу по `Ctrl+R` или `F5`
 
-![alt text](./img/Nginx%208.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11.png)
 
 Перезапустить контейнер по имени
 ```shell

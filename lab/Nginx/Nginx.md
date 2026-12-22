@@ -223,13 +223,13 @@ docker ps -a
 ```shell
 docker inspect my-nginx
 ```
-![](/Dockers/img/Nginx%2014.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/17.png)
 Запустить мониторинг контейнеров
 ```shell
 docker stats
 ```
 
-![](img/2_stats.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/18.png)
 
 
 > Выйти из мониторинга контейнеров можно по `Ctrl+C`
@@ -243,7 +243,7 @@ docker logs my-nginx
 ```shell
 docker logs -f my-nginx
 ```
-![](/Dockers/img/Nginx%2015.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/19.png)
 
 > Выйти из логов в режиме ожидания можно по `Ctrl+C`
 

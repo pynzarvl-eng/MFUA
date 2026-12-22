@@ -288,13 +288,13 @@ docker exec -it my-nginx sh
 ```shell
 uname -a
 ```
-![](/Dockers/img/Nginx%2016.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/14.png)
 
 Получить больше информации об ОС контейнера
 ```shell
 cat /etc/os-release
 ```
-![](/Dockers/img/Nginx%2017.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/15.png)
 
 Установить **Fastfetch**
 ```shell
@@ -305,7 +305,7 @@ apt update && apt install -y fastfetch
 ```shell
 fastfetch
 ```
-![Вывод команды fastfetch](/Dockers/img/Nginx%2018.png)
+![Вывод команды fastfetch](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/16.png)
 
 Можно установить ещё несколько приложений внутри Docker-контейнера:
 ```shell
@@ -318,7 +318,7 @@ apt update && apt install -y fastfetch htop inxi cmatrix hollywood caca-utils mc
 htop
 ```
 
-![Скрин вывода htop](/Dockers/img/Nginx%2019.png)
+![Скрин вывода htop](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/17.png)
 
 > Выйти из `htop` можно по **Q**
 
@@ -326,14 +326,14 @@ htop
 cmatrix
 ```
 
-![Скрин вывода cmatrix]()
+![Скрин вывода cmatrix](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/18.png)
 
 > Выйти из `cmatrix` можно по **Q**
 
 ```shell
 hollywood
 ```
-![Скрин вывода hollywood]()bash
+![Скрин вывода hollywood](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/19.png)bash
 
 > Выйти из `hollywood` можно по `Ctrl-C`
 
@@ -367,7 +367,7 @@ micro /usr/share/nginx/html/index.html
 
 [Проверить изменения на открытой странице >>](http://localhost/)
 
-![Скрин изменённой страницы в браузере](img/)
+![Скрин изменённой страницы в браузере](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/20.png)
 
 Выйти из контейнера:
 ```shell

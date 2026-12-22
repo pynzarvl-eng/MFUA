@@ -10,4 +10,4 @@
 
 -[my-python-app](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/my-python-app/README.md)
 
--[speedest](
+-[speedest](https://github.com/pynzarvl-eng/MFUA/tree/main/lab/speedtest)

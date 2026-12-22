@@ -17,7 +17,7 @@
 docker version
 ```
 
-![Скрин версии Docker](/Dockers/img/Nginx%201.png)
+![Скрин версии Docker](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/1.png)
 
 > Готовые образы берутся из сторонних источников: **Docker Hub** или другие
 

@@ -159,7 +159,7 @@ docker stop my-nginx
 docker rm my-nginx
 ```
 
-![alt text](/Dockers/img/Nginx%209.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/12_1.png)
 
 Если нужно создать ещё один контейнер из этого образа, то:
 ```shell
@@ -182,7 +182,7 @@ docker images
 docker rmi id_образа
 ```
 
-![Скрин состояния docker images](/Dockers/img/Nginx%2010.png)
+![Скрин состояния docker images](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/13.png)
 
 ### 4. Проверить работу контейнера
 
@@ -196,7 +196,7 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker images
 ```
 
-![Скрин образа](/Dockers/img/Nginx%2011.png)
+![Скрин образа](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/14.png)
 
 Показать только запущенные контейнеры
 ```shell
@@ -206,7 +206,7 @@ docker ps
 ```shell
 docker ps -a
 ```
-![Скрин контейнера](/Dockers/img/Nginx%2012.png)
+![Скрин контейнера](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/15.png)
 
 > Из одного образа можно получить несколько контейнеров!
 
@@ -218,7 +218,7 @@ docker ps -a
 ```shell
 docker ps -a
 ```
-![](/Dockers/img/Nginx%2013.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/16.png)
 Показать подробности о контейнере
 ```shell
 docker inspect my-nginx

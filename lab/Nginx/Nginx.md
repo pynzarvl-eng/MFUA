@@ -50,7 +50,7 @@ docker container prune $(docker ps -q)
 docker ps -a
 ```
 
-![](/Dockers/img/Nginx%202.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/2.png)
 
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 ```shell

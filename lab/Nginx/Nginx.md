@@ -79,7 +79,7 @@ docker rmi $(docker images -q)
 docker search nginx
 ```
 
-![Скрин вывода поиска по слову nginx](/Dockers/img/Nginx%203.png)
+![Скрин вывода поиска по слову nginx](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/3.png)
 
 Так же готовый образ можно искать в **Docker Desktop**
 

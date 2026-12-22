@@ -50,8 +50,6 @@ docker container prune $(docker ps -q)
 docker ps -a
 ```
 
-![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/2.png)
-
 - Опционально можно удалить ненужные образы. Показать текущие образы:
 ```shell
 docker images
@@ -79,7 +77,7 @@ docker rmi $(docker images -q)
 docker search nginx
 ```
 
-![Скрин вывода поиска по слову nginx](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/3.png)
+![Скрин вывода поиска по слову nginx](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/2.png)
 
 Так же готовый образ можно искать в **Docker Desktop**
 
@@ -95,13 +93,13 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker ps -a
 ```
 
-![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/4.png)
+![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/3.png)
 
 Показать загруженный на ваш компьютер образ
 ```shell
 docker images
 ```
-![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/5.png)
+![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/4.png)
 
 Показать работающий Nginx
 
@@ -110,36 +108,36 @@ docker images
 curl http://localhost/
 ```
 
-![Скрин вывода curl](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/6.png)
+![Скрин вывода curl](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/5.png)
 
 Способ 2 - [открыть http://localhost/ адрес в браузере](http://localhost/)
 
-![Скрин nginx в браузере](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/7.png)
+![Скрин nginx в браузере](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/6.png)
 
 Опционально, если нужно только получить готовый образ, без создания и запуска контейнера, то
 ```shell
 docker pull nginx
 ```
 
-![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/8.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/7.png)
 
 Получить информацию по загруженному образу:
 ```shell
 docker inspect nginx
 ```
 
-![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/9.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/8.png)
 
 При необходимости остановить контейнер с таким именем:
 ```shell
 docker stop my-nginx
 ```
 
-![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11(10).png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/9.png)
 
 Проверьте остановленное приложение в браузере по тому же адресу, обновив страницу по `Ctrl+R` или `F5`
 
-![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11(10).png)
 
 Перезапустить контейнер по имени
 ```shell
@@ -159,7 +157,7 @@ docker stop my-nginx
 docker rm my-nginx
 ```
 
-![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/12_1.png)
+![alt text](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/11.png)
 
 Если нужно создать ещё один контейнер из этого образа, то:
 ```shell
@@ -182,7 +180,7 @@ docker images
 docker rmi id_образа
 ```
 
-![Скрин состояния docker images](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/13.png)
+![Скрин состояния docker images](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/12_1.png)
 
 ### 4. Проверить работу контейнера
 
@@ -196,7 +194,7 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker images
 ```
 
-![Скрин образа](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/14.png)
+![Скрин образа](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/13.png)
 
 Показать только запущенные контейнеры
 ```shell
@@ -206,7 +204,7 @@ docker ps
 ```shell
 docker ps -a
 ```
-![Скрин контейнера](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/15.png)
+![Скрин контейнера](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/14.png)
 
 > Из одного образа можно получить несколько контейнеров!
 
@@ -218,18 +216,18 @@ docker ps -a
 ```shell
 docker ps -a
 ```
-![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/16.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/15.png)
 Показать подробности о контейнере
 ```shell
 docker inspect my-nginx
 ```
-![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/17.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/16.png)
 Запустить мониторинг контейнеров
 ```shell
 docker stats
 ```
 
-![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/18.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/17.png)
 
 
 > Выйти из мониторинга контейнеров можно по `Ctrl+C`
@@ -243,7 +241,7 @@ docker logs my-nginx
 ```shell
 docker logs -f my-nginx
 ```
-![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/19.png)
+![](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/18.png)
 
 > Выйти из логов в режиме ожидания можно по `Ctrl+C`
 

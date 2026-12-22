@@ -110,11 +110,11 @@ docker images
 curl http://localhost/
 ```
 
-![Скрин вывода curl](/Dockers/img/Nginx%206.png)
+![Скрин вывода curl](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/6.png)
 
 Способ 2 - [открыть http://localhost/ адрес в браузере](http://localhost/)
 
-![Скрин nginx в браузере](/Dockers/img/Nginx%207.png)
+![Скрин nginx в браузере](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/7.png)
 
 Опционально, если нужно только получить готовый образ, без создания и запуска контейнера, то
 ```shell

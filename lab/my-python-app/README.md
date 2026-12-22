@@ -1,1 +1,1 @@
--[](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/my-python-app/1.png)
+[.](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/my-python-app/1.png)

@@ -95,13 +95,13 @@ docker run -d --name my-nginx -p 80:80 nginx
 docker ps -a
 ```
 
-![/](/Dockers/img/Nginx%204.png)
+![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/4.png)
 
 Показать загруженный на ваш компьютер образ
 ```shell
 docker images
 ```
-![/](/Dockers/img/Nginx%205.png)
+![/](https://github.com/pynzarvl-eng/MFUA/blob/main/lab/Nginx/5.png)
 
 Показать работающий Nginx
 
